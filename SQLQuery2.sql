@@ -12,21 +12,22 @@ CREATE TABLE Books
 
 INSERT INTO Books (Title, Author, PublicationYear)
 VALUES
-('Clean Code', 'Robert Martin', 2008),
-('The Pragmatic Programmer', 'Andrew Hunt', 1999),
-('Atomic Habits', 'James Clear', 2018);
+('Clean Code', 'salman faris', 2002),
+('The Pragmatic Programmer', 'Afrah', 2006),
+('Atomic Habits', 'Amaan', 2010);
 
 
 SELECT *FROM Books;
 
 SELECT *
 FROM Books
-WHERE PublicationYear = 2018;
+WHERE PublicationYear = 2002;
 
 SELECT *
 FROM Books
-WHERE Author = 'James Clear';
+WHERE Author = 'afrah';
 
 SELECT DISTINCT Author
 FROM Books;
+
 
